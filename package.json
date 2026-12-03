@@ -1,0 +1,30 @@
+{
+  "name": "hwf-rent-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rent Ledger: a free Hoagie Work Force tool.",
+  "scripts": {
+    "test": "node --test tests/",
+    "bundle": "node tools/bundle.js",
+    "build-ai": "node tools/build_ai.js"
+  },
+  "hwf": {
+    "title": "Rent Ledger",
+    "gsName": "RentLedger.gs",
+    "bundle": [
+      "Core.js",
+      "Sample.js",
+      "Sheet.js"
+    ],
+    "menu": [
+      "setUp",
+      "startMonth",
+      "refresh",
+      "sendReminders",
+      "makeStatements",
+      "loadSampleData",
+      "turnOff"
+    ]
+  },
+  "license": "MIT"
+}
